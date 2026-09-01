@@ -3,9 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
     <title>Document</title>
 </head>
 <body>
+    <!-- // these are non-semantic tags
     <Div>
         <h1>Main Title</h1>
         <h2>Welcome</h2>
@@ -21,5 +23,70 @@
             <li>css</li>
          </ol>
     </Div>
+
+   // these are semantic tags they tell us what they hold
+
+ <header></header>
+ <nav></nav>
+ <main></main>
+ <section></section>
+ <article></article>
+ <footer></footer>
+
+ <div class="header">this is bad approach
+    <header>this is good approach </header>
+ </div> -->
+
+
+ <!-- <header>
+    <h1>my blog</h1>
+
+ </header>
+ <nav> HOME | ABOUT</nav>
+   <main>
+    <section>
+        <article>Hello World</article>
+    </section>
+    <aside>recent posts</aside>
+   </main>
+   <footer>Copyrights 2026 Digiskills</footer> -->
+
+     <form >
+        <label >Username
+        </label>
+        <input type="text"> <br>
+        <br>
+        <label >Email</label>
+        <input type="mail" placeholder="enter your email">
+ <br> <br>
+        <label >Password
+        </label>
+        <input type="password">
+        <br> <br>
+        <label for="Gender">Gender</label>
+        <input type="radio" name="Gender"> Male
+         <input type="radio" name="Gender"> Female
+
+         <br> <br>
+       <Label>Country</Label>
+       <select id="Country">
+        <option value="">Pakistan</option>
+        <option value="">Turkey</option>
+        <option value="">Istanbul</option>
+       </select>
+<br> <br>
+
+       <label for="Address">Address </label>
+      <textarea id="Address" rows="4" cols="30"></textarea> <br> <br>
+
+      <label for="Profile Picture">Profile Picture</label>
+      <input type="file">
+  
+       <input type="checkbox"> i accept the terms &  conditions
+
+       <br> <br>
+
+        <input type="submit">
+     </form>
 </body>
-</html>
+</html> 
